@@ -1,12 +1,12 @@
-"""Sleeping through the alarm excuse, revised after Gemini review.
+"""Sleeping through the alarm excuse, Astra-reviewed.
 
-Gemini's sonic blackout was too technical to mutter half asleep,
-so the alarm became background music for a work dream."""
+Astra kept the relatable dream and added a specific absurd
+status upgrade: already in a suit, leading the meeting."""
 
 import os
 
 LINE = (
-    'My alarm did ring; I just promoted it to background music for a dream where I was already at work, dressed, and weirdly productive.'
+    'The alarm rang, but my dream had already put me in a suit, at work, and somehow already leading the meeting.'
 )
 
 
