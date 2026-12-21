@@ -1,4 +1,4 @@
-"""Sleeping through the alarm excuse, first draft after Gemini review.
+"""Sleeping through the alarm excuse, revised after Gemini review.
 
 Gemini's sonic blackout was too technical to mutter half asleep,
 so the alarm became background music for a work dream."""
